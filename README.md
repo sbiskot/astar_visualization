@@ -2,7 +2,7 @@ A* Algorithm pathfinding visualization tool written in python using pygame
 
 ## Demo
 
-![Demo](https://github.com/sbiskot/astar_visualization/blob/master/demo.gif)
+![Demo](demo.gif)
 
 ## Run
 
